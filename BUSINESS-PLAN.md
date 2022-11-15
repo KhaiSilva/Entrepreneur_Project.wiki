@@ -2,7 +2,7 @@
 
 
 ### B. LONG TERM VISION STATEMENT
-1.Goals: 
+1. Goals: 
 <br>2. Origin Story: 
 <br>3. Purpose, Values, Mission: 
     
