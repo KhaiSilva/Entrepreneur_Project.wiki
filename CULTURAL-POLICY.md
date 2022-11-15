@@ -1,6 +1,3 @@
-# COMPANY NAME HERE
-
-
 #### CORE VALUES
 
 #### MOTIVATION
