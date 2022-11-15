@@ -1,1 +1,1 @@
-Welcome to the Entrepreneur_Project wiki!
+Welcome to Slot and Stop!
