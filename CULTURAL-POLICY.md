@@ -5,7 +5,7 @@
 
 
 #### C. SUMMARY
-1.  Transparency
+1. Transparency
 2. Respect 
 3. Innovation
 4. Collaboration
