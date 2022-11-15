@@ -2,9 +2,9 @@
 
 
 ### B. LONG TERM VISION STATEMENT
-    1. GOALS: 
-    2. ORIGIN OF IDEA: 
-    3. PURPOSE, VALUES, MISSION: 
+    1. Goals: 
+    2. Origin Story: 
+    3. Purpose, Values, Mission: 
     
 ### C. EXTERNAL OPPORTUNITIES
     * Co-Marketing:
