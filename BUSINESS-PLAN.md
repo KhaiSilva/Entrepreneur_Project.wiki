@@ -7,16 +7,16 @@
     3. Purpose, Values, Mission: 
     
 ### C. EXTERNAL OPPORTUNITIES
-     Co-Marketing:
-     Funding Opportunities: Our application is one used by others for spur of the moment meetings that can happen in any place.
+Co-Marketing:
+<br>Funding Opportunities: Our application is one used by others for spur of the moment meetings that can happen in any place.
       > Options for funding can come from the following:
       > > Angel Investors: Jason Calacanis - Early investor in Uber Evernote, and dozens of other startups. He likes to invest early in ideas to receive a better ROI
       > > Venture Capitalist Firms: Summit Partners - Worked with Wildfire Interactive, which was a company focused on providing SaaS marketing software. This is a boon to our app as it is social in nature. 
       > > Data Collectors/Brokers/Aggregators: AdSquare - Company that uses points of interest locations to calculate foot traffic throughout the day in various locations. This is a huge potential for our service as it’s spur of the moment nature lends itself to wanting to find the places people feel more likely to want to group. 
       > > Governments: https://www.federalregister.gov/documents/2022/09/23/2022-20597/smart-grants-notice-of-funding-opportunity Grant given by US Department of Transportation (DOT) to further the idea of smart cities and community technologies and systems to improve transportation efficiency and safety. This program can be used to determine areas of congregation by mass amounts of people and public planning to increase safety, throughput and other measures can be made using our information. 
-     Co-Development with other Companies: 
-     Special Conferences or Trade Shows: 
-     Hackathons or Giveaways: 
+<br>Co-Development with other Companies: 
+<br>Special Conferences or Trade Shows: 
+<br>Hackathons or Giveaways: 
 
 ### D. MEET THE TEAM
 Manny:  
