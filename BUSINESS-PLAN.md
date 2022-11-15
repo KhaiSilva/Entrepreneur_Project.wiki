@@ -13,14 +13,18 @@
     * Special Conferences or Trade Shows: 
     * Hackathons or Giveaways: 
 
-### TEAMS
+### D. MEET THE TEAM
     Manny:
     Jay
     Khai:
     Charles: 
 
 
-### STRATEGY
+### E. STRATEGY
+    * Key Milestones: 
+    * Measurable's: 
+    * How Do We Compare: 
 
-### SLOGAN
+### F. SLOGAN
+    
 
