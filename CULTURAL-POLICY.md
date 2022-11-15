@@ -5,8 +5,8 @@
 
 
 #### C. SUMMARY
-1. Transparency
-3. Respect 
-4. Innovation
-5. Collaboration
-6. Execution
+1.  Transparency
+2. Respect 
+3. Innovation
+4. Collaboration
+5. Execution
