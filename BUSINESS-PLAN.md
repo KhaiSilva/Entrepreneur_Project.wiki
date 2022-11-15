@@ -7,9 +7,18 @@
     3. PURPOSE, VALUES, MISSION: 
     
 ### C. EXTERNAL OPPORTUNITIES
-    1. 
+    * Co-Marketing:
+    * Funding Opportunities: 
+    * Co-Development with other Companies: 
+    * Special Conferences or Trade Shows: 
+    * Hackathons or Giveaways: 
 
 ### TEAMS
+    Manny:
+    Jay
+    Khai:
+    Charles: 
+
 
 ### STRATEGY
 
