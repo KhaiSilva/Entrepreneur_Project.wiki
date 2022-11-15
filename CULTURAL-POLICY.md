@@ -1,5 +1,6 @@
-#### CORE VALUES
+#### A. CORE VALUES
 
-#### MOTIVATION
 
-#### SUMMARY
+#### B. MOTIVATION
+
+#### C. SUMMARY
