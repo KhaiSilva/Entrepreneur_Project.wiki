@@ -40,6 +40,8 @@ Key Milestones: <br>
 
 ### F. SLOGAN
 ***
+# Cultural Policy
+
 #### A. CORE VALUES
 
 
