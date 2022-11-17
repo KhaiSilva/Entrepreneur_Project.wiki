@@ -3,3 +3,41 @@
 Here's the Link to our YouTube page! Please enjoy and download our App!
 
 *INSERT LINK HERE*
+***
+# Business Plan
+### A. Company Name
+
+
+### B. LONG TERM VISION STATEMENT
+1. Goals: <br>
+2. Origin Story: <br>
+3. Purpose, Values, Mission: <br>
+***
+    
+### C. EXTERNAL OPPORTUNITIES
+Co-Marketing:
+<br>Funding Opportunities: Our application is one used by others for spur of the moment meetings that can happen in any place. Options for funding can come from the following:
+      <br> Angel Investors: Jason Calacanis - Early investor in Uber Evernote, and dozens of other startups. He likes to invest early in ideas to receive a better ROI.
+      <br> Venture Capitalist Firms: Summit Partners - Worked with Wildfire Interactive, which was a company focused on providing SaaS marketing software. This is a boon to our app as it is social in nature. 
+      <br> Data Collectors/Brokers/Aggregators: AdSquare - Company that uses points of interest locations to calculate foot traffic throughout the day in various locations. This is a huge potential for our service as it’s spur of the moment nature lends itself to wanting to find the places people feel more likely to want to group.
+      <br> Governments: https://www.federalregister.gov/documents/2022/09/23/2022-20597/smart-grants-notice-of-funding-opportunity Grant given by US Department of Transportation (DOT) to further the idea of smart cities and community technologies and systems to improve transportation efficiency and safety. This program can be used to determine areas of congregation by mass amounts of people and public planning to increase safety, throughput and other measures can be made using our information.  <br>
+<br>Co-Development with other Companies: <br>
+<br>Special Conferences or Trade Shows: <br>
+<br>Hackathons or Giveaways: <br>
+***
+
+### D. MEET THE TEAM
+Manny:  <br>
+<br>Jay: <br>
+<br>Khai: <br>
+<br>Charles: The mysteries behind the man, the myth, and the legend  . Charles is a student entrepreneur studying Computer Science at California State University, East Bay. He has transferred in from a community college in Chula Vista, California and wants to use his skills to become an excellent software engineer. Charles believes that computers and computer technologies are amongst the greatest inventions in the history of mankind, and will one day be viewed with the reverence given to the harness of fire. He is committed to bringing people together with the assistance of technology and aims to use technology for the betterment of all. Charles wants to work with assistance technology that allows differently abled individuals to live as independently as possible. Charles is currently a member of CSU East Bay’s Google Developer Club, and IEEE campus chapter. 
+***
+
+### E. STRATEGY
+Key Milestones: <br>
+<br>Measurable's: <br>
+<br>How Do We Compare: Slot and Stops biggest uniqueness is in the way our application works. It transcends the technology that it utilizes, and brings human connection back to the world. Users choose when and where they get to experience a shared event. Events are generally impromptu as well. This can allow a more natural experience that feels less manufactured compared to other events. The spontaneity of the moment means users are flaking on each other or “ghosting” as is common in today’s younger generation. This happens more in the moment, which allows organic and fulfilling interactions that many other social media services fail to meet.  
+
+### F. SLOGAN
+    
+
