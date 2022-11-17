@@ -4,7 +4,7 @@ Here's the Link to our YouTube page! Please enjoy and download our App!
 
 *INSERT LINK HERE*
 ***
-# Business Plan
+# BUSINESS PLAN
 ### A. Company Name
 
 
@@ -40,7 +40,7 @@ Key Milestones: <br>
 
 ### F. SLOGAN
 ***
-# Cultural Policy
+#CULTURAL POLICY
 
 #### A. CORE VALUES
 
@@ -55,7 +55,7 @@ Key Milestones: <br>
 4. Collaboration
 5. Execution
 ***
-# Ethics Board
+# ETHICS POLICY
 
 ### CORE ITEMS
 
