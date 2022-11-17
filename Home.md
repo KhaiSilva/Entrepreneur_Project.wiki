@@ -1,4 +1,4 @@
-### Welcome to Slot and Stop!
+### Welcome to Connors!
 
 Here's the Link to our YouTube page! Please enjoy and download our App!
 
