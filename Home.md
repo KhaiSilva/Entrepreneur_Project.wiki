@@ -5,8 +5,7 @@ Here's the Link to our YouTube page! Please enjoy and download our App!
 *INSERT LINK HERE*
 ***
 # BUSINESS PLAN
-### A. Company Name
-
+### A. COMPANY NAME
 
 ### B. LONG TERM VISION STATEMENT
 1. Goals: <br>
