@@ -65,10 +65,10 @@ When it comes to choosing the board for our company, we wanted to focus on those
 https://awards.acm.org/award-winners/GOTTERBARN_2611655 <br>
 https://ieeexplore.ieee.org/author/37295896900
 ***
-2. 
-
-# EXPERIMENTATION AND PRIORITIES
-
+2. Kyle Andeer: Kyle Andeer is currently head of Apple's Chief Compliance Officer and Vice President at Apple Legal. His career stretches the 2000s where he began at the Department of Justice's Antitrust division and the Federal Trade Commission. In 2010 Kyle Andeer began a career at Apple and has climbed the ladder to his current position. Andeer has an extensive background in investigating unethical behavior by companies. Andeer's current role as Chief Complaince Officer is testament to his skills in navigating business decisions in the confines of ethical standards.  <br>
+https://www.concurrences.com/en/auteurs/kyle-andeer
+***
+3.
 ### EXPERIMENTATION
 
 ### PRIORITIES
