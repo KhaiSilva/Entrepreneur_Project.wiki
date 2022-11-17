@@ -41,13 +41,13 @@ Key Milestones: <br>
 ***
 # CULTURAL POLICY
 
-#### A. CORE VALUES
+### A. CORE VALUES
 
 
-#### B. MOTIVATION
+### B. MOTIVATION
 
 
-#### C. SUMMARY
+### C. SUMMARY
 1. Transparency
 2. Respect 
 3. Innovation
