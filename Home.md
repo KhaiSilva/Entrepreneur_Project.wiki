@@ -35,7 +35,7 @@ Manny:  <br>
 ### E. STRATEGY
 Key Milestones: <br>
 <br>Measurable's: <br>
-<br>How Do We Compare: Slot and Stops biggest uniqueness is in the way our application works. It transcends the technology that it utilizes, and brings human connection back to the world. Users choose when and where they get to experience a shared event. Events are generally impromptu as well. This can allow a more natural experience that feels less manufactured compared to other events. The spontaneity of the moment means users are flaking on each other or “ghosting” as is common in today’s younger generation. This happens more in the moment, which allows organic and fulfilling interactions that many other social media services fail to meet.  
+<br>How Do We Compare: JoinMe biggest uniqueness is in the way our application works. It transcends the technology that it utilizes, and brings human connection back to the world. Users choose when and where they get to experience a shared event. Events are generally impromptu as well. This can allow a more natural experience that feels less manufactured compared to other events. The spontaneity of the moment means users are flaking on each other or “ghosting” as is common in today’s younger generation. This happens more in the moment, which allows organic and fulfilling interactions that many other social media services fail to meet.  
 
 ### F. SLOGAN: "Don't feel lonely, come join me!"
 ***
