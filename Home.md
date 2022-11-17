@@ -5,7 +5,7 @@ Here's the Link to our YouTube page! Please enjoy and download our App!
 *INSERT LINK HERE*
 ***
 # BUSINESS PLAN
-### A. COMPANY NAME
+### A. COMPANY NAME: JoinMe
 
 ### B. LONG TERM VISION STATEMENT
 1. Goals: <br>
