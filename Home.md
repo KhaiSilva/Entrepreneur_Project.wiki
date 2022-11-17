@@ -39,7 +39,7 @@ Key Milestones: <br>
 
 ### F. SLOGAN: "Don't feel lonely, come join me!"
 ***
-#CULTURAL POLICY
+# CULTURAL POLICY
 
 #### A. CORE VALUES
 
