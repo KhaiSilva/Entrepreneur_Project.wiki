@@ -1,4 +1,4 @@
-### Welcome to Connors!
+### Welcome to JoinMe!
 
 Here's the Link to our YouTube page! Please enjoy and download our App!
 
