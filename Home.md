@@ -58,7 +58,7 @@ We love to feel connected. We love to feel valued and seen. Our culture reflects
 2. Respect 
 3. Innovation
 4. Collaboration
-5. 
+5. Purposeful
 ***
 # ETHICS POLICY
 
