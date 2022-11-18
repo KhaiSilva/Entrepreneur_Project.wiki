@@ -16,7 +16,7 @@ Check the bottom of the page for our YouTube page! Please enjoy and download our
 Co-Marketing: Our application is about the spontaneity of the moment. Unlike our competitors, we must lean into the locations of normal human congregation. The trick is figuring out how to facilitate interactions with our users in a way that does not feel planned. One source of marketing that feels natural is using Ride Sharing and Taxi companies. Uber, and Lyft have massive networks of users that travel to destinations from all over. Partnering with these companies will benefit us because Uber will understand where our users gather. Hitting them with ads to turn our application on at their destination can drive more users to our platform in those moments where there are massive gatherings. In return, users from our application are able to be redirected towards ride sharing apps with their new friends whenever possible. <br>
 https://www.uber.com/us/en/ride/ <br>
 https://www.lyft.com/ <br>
-<br>Funding Opportunities: Our application is one used by others for spur of the moment meetings that can happen in any place. Options for funding can come from the following:
+<br>Funding Opportunities: Our application is one used by others for spur of the moment meetings that can happen in any place. Options for funding can come from the following: <br>
  <br>&nbsp; 1. Angel Investors: Jason Calacanis - Early investor in Uber Evernote, and dozens of other startups. He likes to invest early in ideas to receive a better ROI. <br>
 https://angel.co/p/jason <br>
  <br>&nbsp; 2.  Venture Capitalist Firms: Summit Partners - Worked with Wildfire Interactive, which was a company focused on providing SaaS marketing software. This is a benefit to our app as it is social in nature. Leveraging marketing and ads is a major focus for us as user numbers grow. <br>
@@ -25,8 +25,10 @@ https://www.summitpartners.com/ <br>
  <br>&nbsp; 4. Governments:  Grant given by US Department of Transportation (DOT) to further the idea of smart cities and community technologies and systems to improve transportation efficiency and safety. This program can be used to determine areas of congregation by mass amounts of people and public planning to increase safety, throughput and other measures can be made using our information.  
 https://www.federalregister.gov/documents/2022/09/23/2022-20597/smart-grants-notice-of-funding-opportunity<br>
 <br>Co-Development with other Companies: <br>
-<br>Special Conferences or Trade Shows: <br>
-<br>Hackathons or Giveaways: <br>
+<br>Special Conferences or Trade Shows: Trade shows are an excellent arena for our application to be tested. The Consumer Technology Association's Consumer Electronic Show (CES) is one of the biggest trade shows in the United States for technology companies to show off new products and innovation. Hundreds of thousands of people attend this event, and our application can be used to facilitate meetings with like-minded individuals looking to find products, share products, or partake in testing products. There are several other trade shows like CES, including South By Southwest (SXSW) and Mobile World Congress (MWC)<br>
+https://www.ces.tech/ <br>
+https://www.sxsw.com/ <br> 
+https://www.mwcbarcelona.com/ <br>
 ***
 
 ### D. MEET THE TEAM
