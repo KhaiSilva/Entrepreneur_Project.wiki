@@ -68,7 +68,9 @@ https://ieeexplore.ieee.org/author/37295896900
 2. Kyle Andeer: Kyle Andeer is currently head of Apple's Chief Compliance Officer and Vice President at Apple Legal. His career stretches the 2000s where he began at the Department of Justice's Antitrust division and the Federal Trade Commission. In 2010 Kyle Andeer began a career at Apple and has climbed the ladder to his current position. Andeer has an extensive background in investigating unethical behavior by companies. Andeer's current role as Chief Complaince Officer is testament to his skills in navigating business decisions in the confines of ethical standards.  <br>
 https://www.concurrences.com/en/auteurs/kyle-andeer
 ***
-3.
+3. Margaret Mitchell: Dr. Mitchell is an Artificial Intelligence Scientist. Her work includes research into AI ethics. Artificial Intelligence models require datasets to analyze and evolve. Dr. Mitchell's work was based on the types of datasets and rules governing how AI interacted with them. Her research was focused on creating Artificial Intelligence with a strong ethical model as to not create disparity in the technology itself. We understand that her work can help us model our application in more ethical ways for our customers. <br>
+http://www.m-mitchell.com/
+***
 ### EXPERIMENTATION
 
 ### PRIORITIES
