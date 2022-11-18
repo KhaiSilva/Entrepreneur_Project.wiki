@@ -47,17 +47,18 @@ Key Milestones: <br>
 # CULTURAL POLICY
 
 ### A. CORE VALUES
+What we are and who we are comes down to the experiences we have with ourselves and others. We want JoinMe to be thought of as the application that helps facilitate these interactions and to be the people behind the scenes who can make this happen. The culture of our company must reflect this within as well. We all work together to bring others together. We have to understand what motivates and drives humans to seek out companionship by fostering a workplace of that same behavior. Only then, can we collaborate and focus on reducing the friction and distances between our users. We want to foster an environment of respect towards one another so that our product can respect the user as well.
 
 
 ### B. MOTIVATION
-
+We love to feel connected. We love to feel valued and seen. Our culture reflects that by connecting workers and appreciating their accomplishments to our goals. We must first do well within so we can work on doing well around us. The company will provide its employees an environment that is welcoming and warm so they can thrive and help us serve others.
 
 ### C. SUMMARY
-1. Transparency
+1. Compassion
 2. Respect 
 3. Innovation
 4. Collaboration
-5. Execution
+5. 
 ***
 # ETHICS POLICY
 
