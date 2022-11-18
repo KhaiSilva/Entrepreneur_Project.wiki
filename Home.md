@@ -35,14 +35,30 @@ https://www.mwcbarcelona.com/ <br>
 ![Me n Genesis Coupe](https://user-images.githubusercontent.com/113735676/202768145-e1d0578c-578b-4537-b2e0-c96885e41269.jpg)
 This guy is a car enthusiast and an absolute computer science geek. Emanuel is a student entrepreneur studying Computer Science at California State University, East Bay. His first two years of his upper education he spent at Chabot College, California to discover what his passion was since he was still deciding between Mechanical Engineering and Computer Science. After coming to the conclusion of choosing CS as his path, his dream is to become a backend Software Engineer for a reputable company and code away on algorithms to help sort and manage data. Emanuel is a believer that with good developed software, it will make all our lives a whole lot easier! Emanuel is currently employed at Underwriters Laboratories in Fremont, California as a Technical Specialist whose focus is scripting in Batch and PowerShell.     
 <br>
-<br>Jay: <br>
+<br>Jay: Jay is a student studying Computer Science at California State University, East Bay. He is a member of the IEEE. He previously studied Chemical Engineering at University of California, Riverside.  Jay believes that computer science has become a necessary skill. As all aspects of the world are connected to computers, having even a rudimentary understanding of how computers work is advantageous. Jay is an employee of STMicroelectronics in Santa Clara, California as a Reference Design Engineer, primarily working with the 86100D, while scripting in LabVIEW and Python. He is interested in distributed systems, generative adversarial networks, and Bluetooth. 
+Jay is a vital team member in this startup. He has both technical and sales skills, allowing him to navigate through both the internal and external development of this company. 
+ <br>
 <br>Khai: <br>
 <br>Charles: The mysteries behind the man, the myth, and the legend  . Charles is a student entrepreneur studying Computer Science at California State University, East Bay. He has transferred in from a community college in Chula Vista, California and wants to use his skills to become an excellent software engineer. Charles believes that computers and computer technologies are amongst the greatest inventions in the history of mankind, and will one day be viewed with the reverence given to the harness of fire. He is committed to bringing people together with the assistance of technology and aims to use technology for the betterment of all. Charles wants to work with assistance technology that allows differently abled individuals to live as independently as possible. Charles is currently a member of CSU East Bay’s Google Developer Club, and IEEE campus chapter. 
 ***
 
 ### E. STRATEGY
-Key Milestones: <br>
-<br>Measurable's: <br>
+Closest Potential Competitor: 
+There is nothing quite like JoinMe in the world just yet! Meet up apps such as Tinder and Bumble are for people that specifically go out of their way to look for a small subset of people. JoinMe are for people that are on their way to a certain destination or are already performing an activity, and would like people that are doing a similar activity to join them. Meet up apps primarily use their model of in-app purchases, enhancing their usage and results. However, JoinMe is not a freemium application. It is completely free! The method of generating revenue is to sell the advantage of knowing the information about the users’ current and future location to other businesses, along with displaying advertisements for businesses around the area where the user is and potentially will be. No information will be leaked nor sold to other companies; companies will have to work with us in order to increase their own revenue and products. 
+
+Objectives and Key Results
+Q4: Secure partnerships with Service Industry
+	KR: Finish implementation of API (0 – 100%)
+	KR: Conduct at least 15 face to face meetings with users (0 – 15 sessions)
+
+Q1: Make our company go viral
+	KR: Generate 100k views on Instagram and YouTube (0 – 100k)
+	KR: Get 10k followers/subscribers on Instagram and YouTube (0 – 10k)
+	KR: Increase organic search traffic by 10% (100% - 110%)
+Q2: Optimize Service Quality
+	KR: Decrease velocity with local law enforcement to less than ten minutes (0 – 100%)
+	KR: Reduce complaint average processing time to 1 day (0 – 100%)
+	KR: Decrease velocity with local service industries to less than ten minutes (0 – 100%) 
 <br>How Do We Compare: JoinMe biggest uniqueness is in the way our application works. It transcends the technology that it utilizes, and brings human connection back to the world. Users choose when and where they get to experience a shared event. Events are generally impromptu as well. This can allow a more natural experience that feels less manufactured compared to other events. The spontaneity of the moment means users are flaking on each other or “ghosting” as is common in today’s younger generation. This happens more in the moment, which allows organic and fulfilling interactions that many other social media services fail to meet.  
 
 ### F. SLOGAN: "Don't feel lonely, come join me!"
@@ -91,5 +107,8 @@ http://www.m-mitchell.com/
 ***
 # EXPERIMENTATION & PRIORITIES
 ### EXPERIMENTATION
+JoinMe will begin to test by how much a SaaS like ours can make autonomously. However, before doing so, we need the cooperation of other businesses. In order to secure partnerships with the service industry, we will need cold hard data. We begin by releasing the application with little user oversight; the only data we receive is geolocation based, giving us a rough understanding where users have travelled and how much time they spent there. We link users up with other users provided they go again, and gauge their reaction and output, and what deltas there are. With users with significant delta, we can use this as said cold hard data. Once businesses are on board, we will need an API for external businesses will interact with our API. This way, businesses can buy screen space to the users’ that are currently or in the future will be the vicinity of respective businesses. 
+Once business participants are on board, we will need an explosion of growth. In short, JoinMe will need a viral moment. We use investment funds to buy some social media influencer time, targeting the younger generation (ie. Instagram, Twitch, YouTube Gaming). A short but interesting video will be more than enough to do the trick, and all the influencers will need to do is watch the short clip, and comment about it, garnering interest and piquing interest. We can also post our startup on various forums, greatly increasing the foot traffic to our website, greatly increasing our SEO, which in turn increases the chances of organic traffic. 
+After our application is running smoothly with no issues, we can turn to improving the UI and establishing relations with local law enforcement. Ensuring crime does not happen to a group of people (or from!) is a priority of law enforcement, so keeping them in the loop will greatly increase the safety of our users. 
 
 ### PRIORITIES
