@@ -14,6 +14,7 @@ Check the bottom of the page for our YouTube page! Please enjoy and download our
     
 ### C. EXTERNAL OPPORTUNITIES
 Co-Marketing:
+<br>
 <br>Funding Opportunities: Our application is one used by others for spur of the moment meetings that can happen in any place. Options for funding can come from the following:
  <br> 1. Angel Investors: Jason Calacanis - Early investor in Uber Evernote, and dozens of other startups. He likes to invest early in ideas to receive a better ROI.
  <br> 2.  Venture Capitalist Firms: Summit Partners - Worked with Wildfire Interactive, which was a company focused on providing SaaS marketing software. This is a boon to our app as it is social in nature. 
