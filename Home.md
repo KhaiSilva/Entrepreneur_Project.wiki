@@ -85,6 +85,7 @@ https://www.concurrences.com/en/auteurs/kyle-andeer
 3. Margaret Mitchell: Dr. Mitchell is an Artificial Intelligence Scientist. Her work includes research into AI ethics. Artificial Intelligence models require datasets to analyze and evolve. Dr. Mitchell's work was based on the types of datasets and rules governing how AI interacted with them. Her research was focused on creating Artificial Intelligence with a strong ethical model as to not create disparity in the technology itself. We understand that her work can help us model our application in more ethical ways for our customers. <br>
 http://www.m-mitchell.com/
 ***
+# EXPERIMENTATION & PRIORITIES
 ### EXPERIMENTATION
 
 ### PRIORITIES
