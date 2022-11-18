@@ -13,7 +13,7 @@ Check the bottom of the page for our YouTube page! Please enjoy and download our
 ***
     
 ### C. EXTERNAL OPPORTUNITIES
-Co-Marketing: Our application is about the spontaneity of the moment. Unlike our competitors, we must lean into the locations of normal human congregation. The trick is figuring out how to facilitate interactions with our users in a way that does not feel planned. One source of marketing that feels natural is using Ride Sharing and Taxi companies. Uber, and Lyft have massive networks of users that travel to destinations from all over. Partnering with these companies will benefit us because Uber will understand where our users gather. Hitting them with ads to turn our application on at their destination can drive more users to our platform in those moments where there are massive gatherings. 
+Co-Marketing: Our application is about the spontaneity of the moment. Unlike our competitors, we must lean into the locations of normal human congregation. The trick is figuring out how to facilitate interactions with our users in a way that does not feel planned. One source of marketing that feels natural is using Ride Sharing and Taxi companies. Uber, and Lyft have massive networks of users that travel to destinations from all over. Partnering with these companies will benefit us because Uber will understand where our users gather. Hitting them with ads to turn our application on at their destination can drive more users to our platform in those moments where there are massive gatherings. In return, users from our application are able to be redirected towards ride sharing apps with their new friends whenever possible. <br>
 https://www.uber.com/us/en/ride/ <br>
 https://www.lyft.com/ <br>
 <br>Funding Opportunities: Our application is one used by others for spur of the moment meetings that can happen in any place. Options for funding can come from the following:
@@ -21,7 +21,7 @@ https://www.lyft.com/ <br>
 https://angel.co/p/jason <br>
  <br>&nbsp; 2.  Venture Capitalist Firms: Summit Partners - Worked with Wildfire Interactive, which was a company focused on providing SaaS marketing software. This is a benefit to our app as it is social in nature. Leveraging marketing and ads is a major focus for us as user numbers grow. <br>
 https://www.summitpartners.com/ <br>
- <br>&nbsp; 3. Data Collectors/Brokers/Aggregators: AdSquare - Company that uses points of interest locations to calculate foot traffic throughout the day in various locations. This is a huge potential for our service as it’s spur of the moment nature lends itself to wanting to find the places people feel more likely to want to group.
+ <br>&nbsp; 3. Data Collectors/Brokers/Aggregators: AdSquare - Company that uses points of interest locations to calculate foot traffic throughout the day in various locations. This is a huge potential for our service as it’s spur of the moment nature lends itself to wanting to find the places people feel more likely to want to group. <br>
  <br>&nbsp; 4. Governments:  Grant given by US Department of Transportation (DOT) to further the idea of smart cities and community technologies and systems to improve transportation efficiency and safety. This program can be used to determine areas of congregation by mass amounts of people and public planning to increase safety, throughput and other measures can be made using our information.  
 https://www.federalregister.gov/documents/2022/09/23/2022-20597/smart-grants-notice-of-funding-opportunity<br>
 <br>Co-Development with other Companies: <br>
