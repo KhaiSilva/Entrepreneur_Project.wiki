@@ -31,7 +31,10 @@ https://www.mwcbarcelona.com/ <br>
 ***
 
 ### D. MEET THE TEAM
-Manny:  <br>
+<br>Manny:
+![Me n Genesis Coupe](https://user-images.githubusercontent.com/113735676/202768145-e1d0578c-578b-4537-b2e0-c96885e41269.jpg)
+This guy is a car enthusiast and absolute computer science geek. Emanuel is a student entrepreneur studying Computer Science at California State University, East Bay. His first two years of his upper education he spent at Chabot College, California to discover what his passion was since he was still deciding between Mechanical Engineering and Computer Science. After coming to the conclusion of choosing CS as his path, his dream is to become a backend Software Engineer for a reputable company and code away on algorithms to help sort and manage data. Emanuel is a believer that with good developed software, it will make all our lives a whole lot easier! Emanuel is currently employed at Underwriters Laboratories in Fremont, California as a Technical Specialist whose focus is scripting in Batch and PowerShell.     
+<br>
 <br>Jay: <br>
 <br>Khai: <br>
 <br>Charles: The mysteries behind the man, the myth, and the legend  . Charles is a student entrepreneur studying Computer Science at California State University, East Bay. He has transferred in from a community college in Chula Vista, California and wants to use his skills to become an excellent software engineer. Charles believes that computers and computer technologies are amongst the greatest inventions in the history of mankind, and will one day be viewed with the reverence given to the harness of fire. He is committed to bringing people together with the assistance of technology and aims to use technology for the betterment of all. Charles wants to work with assistance technology that allows differently abled individuals to live as independently as possible. Charles is currently a member of CSU East Bay’s Google Developer Club, and IEEE campus chapter. 
