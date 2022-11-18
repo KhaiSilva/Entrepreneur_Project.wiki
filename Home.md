@@ -1,8 +1,7 @@
 ### Welcome to JoinMe!
 
-Here's the Link to our YouTube page! Please enjoy and download our App!
+Check the bottom of the page for our YouTube page! Please enjoy and download our App!
 
-*INSERT LINK HERE*
 ***
 # BUSINESS PLAN
 ### A. COMPANY NAME: JoinMe
