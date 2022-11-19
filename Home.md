@@ -123,4 +123,4 @@ After our application is running smoothly with no issues, we can turn to improvi
 Our top priority is to identify are most prolific users and understand what drives them to use the application. Our hypothesis is that the users who are most likely to use this application are also ones who spend the most money in the locations they visit. I believe knowing this information is valuable to businesses because we can help them identify repeat business and cater to those customers more easily. We can measure how many times our application is used by a user. Using this information, we’ll identify the top 5% of users and send them surveys to understand their use of our app and any correlation with spending.
 ***
 # YOUTUBE LINK
-Coming soon 
+[Our Channel ](https://www.youtube.com/watch?v=guOyw4lvCeg)
